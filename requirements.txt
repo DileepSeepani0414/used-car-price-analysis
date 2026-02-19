@@ -1,0 +1,8 @@
+NumPy
+Pandas
+requests
+re
+matplotlib
+seaborn
+warnings
+time
